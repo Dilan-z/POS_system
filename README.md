@@ -1,4 +1,4 @@
-# 🛒 POS Complete - Desktop Application
+# 🛒 POS System - Desktop Application
 
 A comprehensive **Point of Sale (POS) System** built using Java with Object-Oriented Programming (OOP) concepts and a Graphical User Interface (GUI). This desktop application is designed to streamline retail operations, sales management, and inventory tracking.
 
